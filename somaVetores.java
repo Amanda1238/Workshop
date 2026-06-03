@@ -8,5 +8,7 @@ public class somaVetores {
         }
         
         System.out.println("A soma dos elementos é: " + soma);
+        System.out.println("A média dos elementos é: " + (soma);
+    );
     }
 }
