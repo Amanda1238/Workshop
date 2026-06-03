@@ -7,6 +7,6 @@ public class somaVetores {
             soma += vetor[i]; 
         }
         
-        System.out.println("A soma dos elementos é: " + soma);
+        System.out.println("A soma dos elementos és: " + soma);
     }
 }
