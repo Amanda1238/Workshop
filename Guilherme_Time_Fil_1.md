@@ -1,2 +1,2 @@
-﻿Nome: GUilherme Epifânio da Silva
+﻿Nome: Guilherme Epifânio da Silva
 Time: Fileira 1
