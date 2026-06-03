@@ -6,7 +6,7 @@ public class somaVetores {
         for (int i = 0; i < vetor.length; i++) {
             soma += vetor[i]; 
         }
-        
+        //Guilherme Epifânio esteve aqui
         System.out.println("A soma dos elementos és: " + soma);
     }
 }
